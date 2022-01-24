@@ -8,3 +8,13 @@ Hiermit werde ich eine bessere Übersicht über meine Arbeit, vorallem in der Be
 
 ## Umsetzung
 Ich werde das Script mit Windows Powershell umsetzen und mit Github die Versionskontrolle durchführen. Das Programmieren werde ich auf VisualStudioCode machen. 
+
+## Testing
+Das Testing werde ich manuell ausführen, die dazugehörigen Testfälle werden hier definiert:
+
+| Testcase | Description | result (ja/nein)|
+| ----------- | ----------- | ----------- |
+| 1 | Logfile eintrag wird gemacht wenn in Script Ordner ein File created wird.  |
+| 2 | Logfile eintrag wird gemacht wenn in Script Ordner ein File renamed wird.  |
+| 3 | Logfile eintrag wird gemacht wenn in Script Ordner ein File updated wird.  |
+| 4 | Logfile eintrag wird gemacht wenn in Script Ordner ein File deleted wird.  | 
