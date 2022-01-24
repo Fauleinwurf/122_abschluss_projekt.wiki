@@ -2,4 +2,6 @@
 
 Dieses Script soll mir dabei helfen mein Arbeitsjournal zu führen. Es sollte immer pro Tag ein Lofile in einer guten Datenstruktur generieren.
 Z.B. Jahr/KalenderWoche/Wochentag.txt
-In der zu überwachende Ordner
+In dem Script soll der zu überwachende Ordner angegeben werden können sowie der Ort andem die Logs gespeichert werden sollten. Im Logfile soll der Pfad zum Geänderten file, der Änderungstyp (Renamed, Updated, Created, Deleted) und der Zeitpunkt angegeben werden. Und nach Zeit sortiert sein. 
+
+Hiermit werde ich eine bessere Übersicht über meine Arbeit, vorallem in der Berufsschule haben.
