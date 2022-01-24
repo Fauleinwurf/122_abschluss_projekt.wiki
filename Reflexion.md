@@ -1,0 +1,1 @@
+Es war recht anspruchsvoll nochmal alles mit PowerShell zu lernen jedoch konnte ich die Syntax recht schnell aufnehmen. Es gab aber viele Probleme mit der Abspeicherung des Logfiles sowie der Benützung der globalen variablen. Was mir oft mühsame 3-4h Problemlösung eingebrockt hat.
