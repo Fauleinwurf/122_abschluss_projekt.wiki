@@ -1,6 +1,6 @@
-## Script überwacher
+## Script Überwacher
 
-Dieses Script soll mir dabei helfen mein Arbeitsjournal zu führen. Es sollte immer pro Tag ein Lofile in einer guten Datenstruktur generieren.
+Dieses Script soll mir dabei helfen mein Arbeitsjournal zu führen. Es sollte immer pro Tag ein Logfile in einer guten Datenstruktur generieren.
 Z.B. Jahr/KalenderWoche/Wochentag.txt
 In dem Script soll der zu überwachende Ordner angegeben werden können sowie der Ort andem die Logs gespeichert werden sollten. Im Logfile soll der Pfad zum Geänderten file, der Änderungstyp (Renamed, Updated, Created, Deleted) und der Zeitpunkt angegeben werden. Und nach Zeit sortiert sein. 
 
