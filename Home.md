@@ -9,6 +9,12 @@ Hiermit werde ich eine bessere Übersicht über meine Arbeit, vorallem in der Be
 ## Umsetzung
 Ich werde das Script mit Windows Powershell umsetzen und mit Github die Versionskontrolle durchführen. Das Programmieren werde ich auf VisualStudioCode machen. Projekt alleine umgesetzt.
 
+## Activity diagram
+Ist in projektstruktur von Git zu finden!
+
+## Modul Selbstbewerung
+Ist in projektstruktur von Git zu finden!
+
 ## Testing
 Das Testing werde ich manuell ausführen, die dazugehörigen Testfälle werden hier definiert:
 
