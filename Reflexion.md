@@ -1,2 +1,0 @@
-Es war recht anspruchsvoll nochmal alles mit PowerShell zu lernen jedoch konnte ich die Syntax recht schnell aufnehmen. Es gab aber viele Probleme mit der Abspeicherung des Logfiles sowie der Benützung der globalen variablen. Was mir mühsame 3-4h Problemlösung eingebrockt hat.
-Was auch sehr Kräfte zehrend war war, dass ich ein komplett neues git-repo erstellen musste, weil das alte cracked war. Jedoch funktioniert jetzt alles und ich kann zufrieden das Projekt abgeben.
