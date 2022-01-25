@@ -7,7 +7,7 @@ In dem Script soll der zu überwachende Ordner angegeben werden können sowie de
 Hiermit werde ich eine bessere Übersicht über meine Arbeit, vorallem in der Berufsschule haben.
 
 ## Umsetzung
-Ich werde das Script mit Windows Powershell umsetzen und mit Github die Versionskontrolle durchführen. Das Programmieren werde ich auf VisualStudioCode machen. 
+Ich werde das Script mit Windows Powershell umsetzen und mit Github die Versionskontrolle durchführen. Das Programmieren werde ich auf VisualStudioCode machen. Projekt alleine umgesetzt.
 
 ## Testing
 Das Testing werde ich manuell ausführen, die dazugehörigen Testfälle werden hier definiert:
