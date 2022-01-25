@@ -25,3 +25,7 @@ Das Testing werde ich manuell ausführen, die dazugehörigen Testfälle werden h
 | Über Powershell informieren, Syntax kennenlernen w| 5h  |
 | Implementiereung des Grundprinzips | 2h  |
 | Ausarbeitung des Prgramms | 5h  |
+
+## Reflexion
+Es war recht anspruchsvoll nochmal alles mit PowerShell zu lernen jedoch konnte ich die Syntax recht schnell aufnehmen. Es gab aber viele Probleme mit der Abspeicherung des Logfiles sowie der Benützung der globalen variablen. Was mir mühsame 3-4h Problemlösung eingebrockt hat.
+Was auch sehr Kräfte zehrend war war, dass ich ein komplett neues git-repo erstellen musste, weil das alte cracked war. Jedoch funktioniert jetzt alles und ich kann zufrieden das Projekt abgeben.
