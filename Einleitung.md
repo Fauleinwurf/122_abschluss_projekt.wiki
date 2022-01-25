@@ -14,10 +14,10 @@ Das Testing werde ich manuell ausführen, die dazugehörigen Testfälle werden h
 
 | Testcase | Description | result (ja/nein)|
 | ----------- | ----------- | ----------- |
-| 1 | Logfile eintrag wird gemacht wenn in Script Ordner ein File created wird.  | |
-| 2 | Logfile eintrag wird gemacht wenn in Script Ordner ein File renamed wird.  | |
-| 3 | Logfile eintrag wird gemacht wenn in Script Ordner ein File updated wird.  | |
-| 4 | Logfile eintrag wird gemacht wenn in Script Ordner ein File deleted wird.  | |
+| 1 | Logfile eintrag wird gemacht wenn in Script Ordner ein File created wird.  | ja |
+| 2 | Logfile eintrag wird gemacht wenn in Script Ordner ein File renamed wird.  | ja |
+| 3 | Logfile eintrag wird gemacht wenn in Script Ordner ein File updated wird.  | ja |
+| 4 | Logfile eintrag wird gemacht wenn in Script Ordner ein File deleted wird.  | ja |
 
 ## Arbeiten
 | Arbeit| Zeitaufwand |
